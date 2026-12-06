@@ -1,0 +1,13 @@
+{
+  "fields": {
+    "COLOR": ["BLUE", "RED"],
+    "SIZE": ["SMALL", "LARGE"],
+    "ZONE": ["NORTH", "SOUTH"]
+  },
+  "rows": [
+    "A small blue sculpture in the north gallery.",
+    "A small blue bowl in the south gallery.",
+    "A large red vase in the north gallery.",
+    "A large red panel in the south gallery."
+  ]
+}
