@@ -1,0 +1,142 @@
+{
+  "network": "StudioNet",
+  "source_commit": "1387b83226e95551f1cfc9bbb2868d61debb2061",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x61D0fA9787E39e3AfE9207C57a007a36CEA38Bf8",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "stoneforger10/projection-budget/1387b83226e95551f1cfc9bbb2868d61debb2061/fixtures/collection.json",
+        "1489070e0ff1400d917cc7a7ebe13258f794e00c4573f0856ac30a0c79829313"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xd81e165157bd71b25ad2af4bde95d659a3fe1aa32939aa3b19dfae7a77277ddb",
+      "receipt": {
+        "hash": "0xd81e165157bd71b25ad2af4bde95d659a3fe1aa32939aa3b19dfae7a77277ddb",
+        "address": "0x2Fc0D97FF47d32eE8b798f740527E6A0eD607603",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "compile",
+      "signer": "0x61D0fA9787E39e3AfE9207C57a007a36CEA38Bf8",
+      "nonce": "0x1",
+      "functionName": "compile",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xb87a770c843f240bf2e68359be3f46d532737d227c4e34bd7511586e123423dd",
+      "receipt": {
+        "hash": "0xb87a770c843f240bf2e68359be3f46d532737d227c4e34bd7511586e123423dd",
+        "address": "0x2Fc0D97FF47d32eE8b798f740527E6A0eD607603",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x61D0fA9787E39e3AfE9207C57a007a36CEA38Bf8",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x2Fc0D97FF47d32eE8b798f740527E6A0eD607603",
+  "source": {
+    "address": "0x2Fc0D97FF47d32eE8b798f740527E6A0eD607603",
+    "source_match": true,
+    "sha256": "e06e10c33f1d799ca4126f0e35fae66c81396f86289b2fd2d76df88ab2decb09"
+  },
+  "audit": {
+    "dataset": {
+      "fields": [
+        "COLOR",
+        "SIZE",
+        "ZONE"
+      ],
+      "matrix": [
+        [
+          "BLUE",
+          "SMALL",
+          "NORTH"
+        ],
+        [
+          "BLUE",
+          "SMALL",
+          "SOUTH"
+        ],
+        [
+          "RED",
+          "LARGE",
+          "NORTH"
+        ],
+        [
+          "RED",
+          "LARGE",
+          "SOUTH"
+        ]
+      ],
+      "sha256": "1489070e0ff1400d917cc7a7ebe13258f794e00c4573f0856ac30a0c79829313",
+      "source": "{\n  \"fields\": {\n    \"COLOR\": [\"BLUE\", \"RED\"],\n    \"SIZE\": [\"SMALL\", \"LARGE\"],\n    \"ZONE\": [\"NORTH\", \"SOUTH\"]\n  },\n  \"rows\": [\n    \"A small blue sculpture in the north gallery.\",\n    \"A small blue bowl in the south gallery.\",\n    \"A large red vase in the north gallery.\",\n    \"A large red panel in the south gallery.\"\n  ]\n}\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/stoneforger10/projection-budget/1387b83226e95551f1cfc9bbb2868d61debb2061/fixtures/collection.json"
+    },
+    "projections": {
+      "1": {
+        "fields": [
+          "COLOR",
+          "SIZE",
+          "ZONE"
+        ],
+        "group_sizes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "mask": 7,
+        "minimum_group_size": 1,
+        "status": "READY",
+        "utility": 12
+      },
+      "2": {
+        "fields": [
+          "COLOR",
+          "SIZE"
+        ],
+        "group_sizes": [
+          2,
+          2
+        ],
+        "mask": 3,
+        "minimum_group_size": 2,
+        "status": "READY",
+        "utility": 7
+      },
+      "3": {
+        "fields": [],
+        "group_sizes": [
+          4
+        ],
+        "mask": 0,
+        "minimum_group_size": 4,
+        "status": "READY",
+        "utility": 0
+      }
+    }
+  },
+  "verified": true
+}
